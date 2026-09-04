@@ -226,6 +226,29 @@ $$\therefore \text{Eligible}(Pooja) = \mathbf{TRUE}$$
 
 ---
 
+## 🌐 Production & Vercel Deployment Guide
+
+### Option 1: One-Click Vercel Deployment from GitHub
+
+1. **Push to GitHub**:
+   ```bash
+   git remote add origin https://github.com/<your-username>/LogicMatch.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+2. **Import Project into Vercel**:
+   - Go to [vercel.com](https://vercel.com) and click **"Add New Project"**.
+   - Select your **`LogicMatch`** repository.
+   - Vercel automatically detects the pre-configured `vercel.json` file.
+   - Click **Deploy**!
+
+3. **What Vercel Configures Automatically**:
+   - **Frontend**: Vite React statically built and globally distributed via Vercel Edge Network.
+   - **Backend API**: Python serverless functions via `api/index.py` handling all `/api/*` endpoints with automated SQLite seed initialization.
+
+---
+
 ## 🎓 Academic Presentation Notes
 
 When presenting this Capstone Project:
