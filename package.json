@@ -1,0 +1,11 @@
+{
+  "name": "logicmatch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Predicate Logic-Based Resume Screening System for Job Applicant Matching",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  }
+}
